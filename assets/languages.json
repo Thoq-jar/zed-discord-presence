@@ -1,4 +1,4 @@
-{
+{ ".jai": "jai",
   "nodemon.json": "nodemon",
   "package.json": "npm",
   "turbo.json": "turbo",
